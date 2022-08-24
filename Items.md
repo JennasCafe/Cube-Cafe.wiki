@@ -1,0 +1,4 @@
+# Weapons
+# Tools
+# Armor
+# Misc
